@@ -68,3 +68,10 @@ Total OUT: 8
 - output_video.mp4
 - final_heatmap.jpg
 - heatmap_overlay.jpg
+
+
+## Project Output Video
+
+Click below to watch the final output video.
+
+[Watch People Flow Detection Video](https://drive.google.com/file/d/16K2UvjoldBmqLphBob8Y9XejsNQdw-fr/view?usp=sharing)
